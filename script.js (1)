@@ -1,0 +1,524 @@
+// QA Database for AI Chat
+const QA_DATABASE = [
+  {
+    keywords: ["hello", "hi", "hey", "greetings"],
+    answer:
+      "Hello! I'm Oko's AI Assistant. I'm here to answer questions about Oko's skills, projects, services, and experience. What would you like to know?",
+  },
+  {
+    keywords: ["who", "yourself", "oko", "about", "tell me"],
+    answer:
+      "I'm Oko Monday Ekaneze, a self-taught Frontend Developer from Cross River State, Nigeria. I'm also studying Business Administration & Management at ISA Mustafa Agwai I Polytechnic, Lafia. My passion is building clean, usable, and impactful digital experiences that solve real-world problems.",
+  },
+  {
+    keywords: ["skills", "what can you do", "expertise", "technologies"],
+    answer:
+      "Frontend: HTML, CSS, Tailwind CSS, JavaScript, React.js\nBackend (Learning): Node.js, Express.js, MongoDB\nDesign: UI/UX, Logo Design, Digital Marketing Design, Video Editing\nTools: Figma, Canva, Photoshop, CapCut\nBusiness: Strategy, Planning, SME Development, Market Analysis",
+  },
+  {
+    keywords: ["projects", "portfolio", "work", "done", "created"],
+    answer:
+      "Business Admin Projects: Business Strategy & Planning, SME Business Development, Digital Branding & Marketing\nWeb Projects: Personal portfolio websites, School project management, Business landing pages, Brand identity, Social media campaigns, E-commerce frontends",
+  },
+  {
+    keywords: ["services", "what do you offer", "hire", "work together"],
+    answer:
+      "Frontend Development, Backend Development, UI/UX Design, Logo & Brand Design, Digital Marketing Design, Full Branding Solutions, Video Editing, Business Consultation, SME Development Strategy",
+  },
+  {
+    keywords: ["contact", "email", "phone", "whatsapp"],
+    answer:
+      "Email: ekanezemonday@gmail.com\nWhatsApp: +234 815 593 1801\nI'm available worldwide and respond within 24 hours.",
+  },
+  {
+    keywords: ["remote", "location", "where", "based"],
+    answer:
+      "I'm based in Nigeria but work remotely with clients worldwide. Remote collaboration enables me to serve amazing projects regardless of location.",
+  },
+  {
+    keywords: ["business", "administration", "management"],
+    answer:
+      "I'm studying Business Administration & Management and have experience in business strategy, planning, SME development, and market analysis. I combine technical skills with business acumen to create solutions that drive real value.",
+  },
+  {
+    keywords: ["time", "turnaround", "how long", "delivery"],
+    answer:
+      "Simple projects: 1-2 weeks\nModerate projects: 2-3 weeks\nComplex projects: 3-4 weeks\nI provide detailed timelines during consultation.",
+  },
+  {
+    keywords: ["support", "maintenance", "after", "ongoing"],
+    answer:
+      "Yes! I offer post-launch support and maintenance packages to ensure your digital presence stays updated and performs optimally.",
+  },
+  {
+    keywords: ["price", "cost", "pricing", "budget"],
+    answer:
+      "I offer flexible pricing based on project scope. Every project is unique, so I provide custom quotes after understanding your needs. Contact me for a free consultation.",
+  },
+  {
+    keywords: ["process", "how it works", "workflow"],
+    answer:
+      "1. Discovery & Consultation\n2. Proposal & Timeline\n3. Design & Planning\n4. Development & Implementation\n5. Testing & Refinement\n6. Launch & Support\nI keep you involved at every stage.",
+  },
+  {
+    keywords: ["design", "ux", "ui", "figma"],
+    answer:
+      "I create beautiful, intuitive designs prioritizing user experience. Using Figma and other tools, I build prototypes and high-fidelity mockups before development.",
+  },
+  {
+    keywords: ["development", "code", "programming", "frontend"],
+    answer:
+      "I specialize in modern frontend using React, JavaScript, HTML, CSS, and Tailwind CSS. I write clean, maintainable code following industry best practices.",
+  },
+  {
+    keywords: ["branding", "logo", "brand identity"],
+    answer:
+      "I create complete branding solutions including logo design, color schemes, typography, brand guidelines, and full visual identity systems.",
+  },
+  {
+    keywords: ["video", "editing", "content", "capcut"],
+    answer:
+      "I offer video editing and content creation using CapCut. Perfect for social media, promotional videos, and marketing content.",
+  },
+  {
+    keywords: ["responsive", "mobile", "tablet"],
+    answer:
+      "All my work is fully responsive and optimized for all devices. User experience is consistent across mobile phones, tablets, and desktops.",
+  },
+  {
+    keywords: ["accessibility", "seo", "performance"],
+    answer:
+      "I prioritize accessibility, SEO optimization, and performance. Your website will be fast, accessible, and rank well in search engines.",
+  },
+  {
+    keywords: ["payment", "terms", "deposit"],
+    answer:
+      "I offer flexible payment terms tailored to your project needs. Typically: deposit upfront, balance upon completion. Let's discuss what works best for you.",
+  },
+  {
+    keywords: ["testimonial", "review", "feedback"],
+    answer:
+      "I'm proud to have received excellent feedback from previous clients. Check the testimonials section to see what my clients say about working with me.",
+  },
+  {
+    keywords: ["student", "study", "education"],
+    answer:
+      "I'm currently a student at ISA Mustafa Agwai I Polytechnic, Lafia, studying Business Administration & Management while pursuing my passion for web development.",
+  },
+  {
+    keywords: ["react", "next.js", "framework"],
+    answer:
+      "I'm proficient in React.js and currently exploring Next.js for full-stack development. These frameworks allow me to build scalable, modern applications.",
+  },
+  {
+    keywords: ["nigeria", "cross river", "lafia"],
+    answer:
+      "I'm from Cross River State, Nigeria, and currently study in Lafia, Nasarawa State. I work remotely with clients worldwide and bring a local and global perspective to my work.",
+  },
+  {
+    keywords: ["thanks", "thank you", "appreciate"],
+    answer:
+      "You're welcome! Feel free to ask me anything else about Oko's services or projects. Reach out via email or WhatsApp to get started!",
+  },
+]
+
+// Projects Data
+const projectsData = [
+  {
+    title: "Personal Portfolio Website",
+    description: "Modern, responsive portfolio showcasing projects and skills",
+    image: "https://upload.pinnocent.com/assets/files/upload-1764365211.jpg",
+    tags: ["React", "Tailwind CSS"],
+  },
+  {
+    title: "School Project Management",
+    description: "Collaborative application for managing projects",
+    image: "https://upload.pinnocent.com/assets/files/upload-1764365298.jpg",
+    tags: ["React", "JavaScript"],
+  },
+  {
+    title: "Professional Business Landing",
+    description: "High-converting landing pages for SMEs",
+    image: "https://upload.pinnocent.com/assets/files/upload-1764365166.jpg",
+    tags: ["HTML", "CSS"],
+  },
+  {
+    title: "Brand Identity Package",
+    description: "Complete branding solution with logo and guidelines",
+    image: "https://upload.pinnocent.com/assets/files/upload-1764365418.jpg",
+    tags: ["Figma", "Design"],
+  },
+  {
+    title: "E-Commerce Frontend",
+    description: "Responsive modern e-commerce platform",
+    image: "https://upload.pinnocent.com/assets/files/upload-1764365490.jpg",
+    tags: ["React", "Tailwind"],
+  },
+  {
+    title: "Social Media Marketing",
+    description: "Creative campaigns and digital marketing designs",
+    image: "https://upload.pinnocent.com/assets/files/upload-1764365418.jpg",
+    tags: ["Canva", "Design"],
+  },
+]
+
+// Testimonials Data
+const testimonialsData = [
+  {
+    text: "Oko delivered exactly what we needed. Professional, reliable, and excellent communication.",
+    author: "Student Business Group",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370378.jpg",
+  },
+  {
+    text: "The website looks amazing. Oko went above and beyond with design and functionality.",
+    author: "Small Business Owner",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370378.jpg",
+  },
+  {
+    text: "Exceptional work on branding. Oko understood our vision and delivered creative solutions.",
+    author: "Tech Startup CEO",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370264.jpg",
+  },
+  {
+    text: "Outstanding frontend development. Clean code, great communication, highly recommended.",
+    author: "Project Manager",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370192.jpg",
+  },
+  {
+    text: "Ako's creativity and technical skills are impressive. Delivered on time and within budget.",
+    author: "Business Consultant",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370378.jpg",
+  },
+  {
+    text: "Professional approach to every project. Oko is a great problem solver and team player.",
+    author: "Marketing Director",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370192.jpg",
+  },
+  {
+    text: "Best decision was hiring Oko. Creative, professional, and delivers exceptional results.",
+    author: "Digital Agency Owner",
+    rating: 5,
+    image: "https://upload.pinnocent.com/assets/files/upload-1764370264.jpg",
+  },
+]
+
+// FAQ Data
+const faqData = [
+  {
+    question: "Why web development?",
+    answer:
+      "I love turning ideas into real interactive experiences. Creating something people can see, touch, and interact with online is magical.",
+  },
+  {
+    question: "Do you work remotely?",
+    answer:
+      "Yes! I work with clients worldwide. Remote collaboration allows me to serve amazing projects regardless of location.",
+  },
+  {
+    question: "Can you handle full branding?",
+    answer:
+      "Absolutely. I offer complete branding solutions including design, website development, and online presence strategy.",
+  },
+  {
+    question: "What's your turnaround time?",
+    answer:
+      "Simple: 1-2 weeks, Moderate: 2-3 weeks, Complex: 3-4 weeks. I provide detailed timelines during consultation.",
+  },
+  {
+    question: "Do you provide ongoing support?",
+    answer: "Yes! I offer post-launch support and maintenance to keep your digital presence updated and performing.",
+  },
+  {
+    question: "How do you price projects?",
+    answer: "Flexible pricing based on scope. Contact me for a free consultation and custom quote.",
+  },
+]
+
+let galleryIndex = 0
+
+// Initialize on page load
+document.addEventListener("DOMContentLoaded", () => {
+  initializeNavigation()
+  initializeDarkMode()
+  renderProjects()
+  renderTestimonials()
+  renderFAQ()
+  initializeContactForm()
+  initializeChat()
+  initializeGallery()
+})
+
+// Dark Mode Toggle
+function initializeDarkMode() {
+  const toggle = document.getElementById("darkModeToggle")
+  const sunIcon = toggle.querySelector(".sun-icon")
+  const moonIcon = toggle.querySelector(".moon-icon")
+
+  // Check for saved preference
+  const isDarkMode = localStorage.getItem("darkMode") === "true"
+  if (isDarkMode) {
+    document.body.classList.add("dark-mode")
+    sunIcon.classList.add("hidden")
+    moonIcon.classList.remove("hidden")
+  }
+
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode")
+    const isNowDark = document.body.classList.contains("dark-mode")
+    localStorage.setItem("darkMode", isNowDark)
+
+    sunIcon.classList.toggle("hidden")
+    moonIcon.classList.toggle("hidden")
+  })
+}
+
+// Navigation
+function initializeNavigation() {
+  const menuToggle = document.getElementById("menuToggle")
+  const mobileMenu = document.getElementById("mobileMenu")
+  const menuBackdrop = document.getElementById("menuBackdrop")
+  const mobileLinks = document.querySelectorAll(".mobile-menu-link")
+
+  function closeMenu() {
+    mobileMenu.classList.add("hidden")
+    document.querySelector(".menu-icon").classList.remove("hidden")
+    document.querySelector(".close-icon").classList.add("hidden")
+  }
+
+  menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden")
+    document.querySelector(".menu-icon").classList.toggle("hidden")
+    document.querySelector(".close-icon").classList.toggle("hidden")
+  })
+
+  menuBackdrop.addEventListener("click", closeMenu)
+  mobileLinks.forEach((link) => link.addEventListener("click", closeMenu))
+
+  window.addEventListener("scroll", () => {
+    const navbar = document.querySelector(".navbar")
+    navbar.classList.toggle("scrolled", window.scrollY > 50)
+  })
+}
+
+// Gallery Navigation
+function moveGallery(direction) {
+  const gallery = document.getElementById("businessGallery")
+  const items = gallery.querySelectorAll(".gallery-item").length
+  galleryIndex = (galleryIndex + direction + items) % items
+  gallery.style.transform = `translateX(-${galleryIndex * 100}%)`
+}
+
+function initializeGallery() {
+  const gallery = document.getElementById("businessGallery")
+  gallery.style.transform = "translateX(0)"
+}
+
+// Render Projects
+function renderProjects() {
+  const projectsGrid = document.getElementById("projectsGrid")
+  projectsGrid.innerHTML = projectsData
+    .map(
+      (project) => `
+    <div class="project-card">
+      <div class="project-image">
+        <img src="${project.image}" alt="${project.title}" onerror="this.parentElement.style.background='linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(249, 115, 22, 0.2))'">
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">${project.title}</h3>
+        <p class="project-description">${project.description}</p>
+        <div class="project-tags">
+          ${project.tags.map((tag) => `<span class="project-tag">${tag}</span>`).join("")}
+        </div>
+      </div>
+    </div>
+  `,
+    )
+    .join("")
+}
+
+// Render Testimonials
+function renderTestimonials() {
+  const testimonialsGrid = document.getElementById("testimonialsGrid")
+  testimonialsGrid.innerHTML = testimonialsData
+    .map(
+      (testimonial) => `
+    <div class="testimonial-card">
+      <img src="${testimonial.image}" alt="${testimonial.author}" class="testimonial-author-image">
+      <div class="stars">
+        ${Array(testimonial.rating)
+          .fill()
+          .map(() => '<div class="star"></div>')
+          .join("")}
+      </div>
+      <p class="testimonial-text">"${testimonial.text}"</p>
+      <p class="testimonial-author">- ${testimonial.author}</p>
+    </div>
+  `,
+    )
+    .join("")
+
+  // Add View All button functionality
+  const viewAllBtn = document.getElementById("viewAllBtn")
+  const showLessBtn = document.getElementById("showLessBtn")
+
+  if (testimonialsData.length > 3) {
+    viewAllBtn.style.display = "block"
+    viewAllBtn.addEventListener("click", () => {
+      testimonialsGrid.classList.add("expanded")
+      viewAllBtn.style.display = "none"
+      showLessBtn.style.display = "block"
+    })
+
+    showLessBtn.addEventListener("click", () => {
+      testimonialsGrid.classList.remove("expanded")
+      viewAllBtn.style.display = "block"
+      showLessBtn.style.display = "none"
+    })
+  }
+}
+
+// Render FAQ
+function renderFAQ() {
+  const faqContainer = document.getElementById("faqContainer")
+  faqContainer.innerHTML = faqData
+    .map(
+      (faq, idx) => `
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFAQ(${idx})">
+        <span>${faq.question}</span>
+        <svg class="faq-toggle" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+        </svg>
+      </button>
+      <div class="faq-answer" id="faq-${idx}">
+        <div class="faq-answer-text">${faq.answer}</div>
+      </div>
+    </div>
+  `,
+    )
+    .join("")
+
+  if (faqData.length > 0) toggleFAQ(0)
+}
+
+function toggleFAQ(index) {
+  const answer = document.getElementById(`faq-${index}`)
+  const question = answer.previousElementSibling
+  const toggle = question.querySelector(".faq-toggle")
+
+  document.querySelectorAll(".faq-answer").forEach((item, i) => {
+    if (i !== index) {
+      item.classList.remove("open")
+      item.previousElementSibling.querySelector(".faq-toggle").classList.remove("open")
+    }
+  })
+
+  answer.classList.toggle("open")
+  toggle.classList.toggle("open")
+}
+
+// Contact Form
+function initializeContactForm() {
+  const contactForm = document.getElementById("contactForm")
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault()
+
+    const formData = {
+      name: contactForm.querySelector('input[name="name"]').value,
+      email: contactForm.querySelector('input[name="email"]').value,
+      subject: contactForm.querySelector('input[name="subject"]').value,
+      message: contactForm.querySelector('textarea[name="message"]').value,
+    }
+
+    const submitBtn = contactForm.querySelector('button[type="submit"]')
+    submitBtn.disabled = true
+    document.getElementById("submitText").textContent = "Sending..."
+
+    setTimeout(() => {
+      showSuccessPopup(formData.name)
+      contactForm.reset()
+      submitBtn.disabled = false
+      document.getElementById("submitText").textContent = "Send Message"
+    }, 1000)
+  })
+}
+
+function showSuccessPopup(clientName) {
+  const popup = document.getElementById("successPopup")
+  document.getElementById("clientNameDisplay").textContent = clientName
+  popup.classList.remove("hidden")
+}
+
+function closeSuccessPopup() {
+  document.getElementById("successPopup").classList.add("hidden")
+}
+
+// AI Chat
+function initializeChat() {
+  const chatToggle = document.getElementById("chatToggle")
+  const chatWindow = document.getElementById("chatWindow")
+  const chatForm = document.getElementById("chatForm")
+  const chatInput = document.getElementById("chatInput")
+  const chatMessages = document.getElementById("chatMessages")
+
+  chatToggle.addEventListener("click", () => {
+    chatWindow.classList.toggle("open")
+    if (chatWindow.classList.contains("open")) {
+      chatInput.focus()
+      if (chatMessages.children.length === 0) {
+        addChatMessage(
+          "Hello! I'm Oko's AI Assistant. I'm here to answer questions about Oko's skills, projects, services, and experience. What would you like to know?",
+          "bot",
+        )
+      }
+    }
+  })
+
+  chatForm.addEventListener("submit", (e) => {
+    e.preventDefault()
+    const message = chatInput.value.trim()
+
+    if (!message) return
+
+    addChatMessage(message, "user")
+    chatInput.value = ""
+
+    setTimeout(() => {
+      const botResponse = findAnswer(message)
+      addChatMessage(botResponse, "bot")
+    }, 300)
+  })
+
+  function addChatMessage(text, sender) {
+    const messageDiv = document.createElement("div")
+    messageDiv.className = `chat-message ${sender}`
+    messageDiv.innerHTML = `<div class="chat-message-content">${text.replace(/\n/g, "<br>")}</div>`
+    chatMessages.appendChild(messageDiv)
+    chatMessages.scrollTop = chatMessages.scrollHeight
+  }
+
+  function findAnswer(userText) {
+    const lowerText = userText.toLowerCase()
+
+    for (const qa of QA_DATABASE) {
+      if (qa.keywords.some((keyword) => lowerText.includes(keyword))) {
+        return qa.answer
+      }
+    }
+
+    return "That's a great question! I might not have a specific answer, but feel free to reach out directly to Oko at ekanezemonday@gmail.com or WhatsApp +234 815 593 1801."
+  }
+}
+
+// WhatsApp button
+document.getElementById("whatsappBtn").addEventListener("click", () => {
+  window.open("https://wa.me/234815593180", "_blank")
+})
+
+window.scrollTo(0, 0)
